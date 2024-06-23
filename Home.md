@@ -2,5 +2,6 @@
 
 インストール～基本設定の方法、主要な機能の説明、カスタマイズのメモ書きです。
 
-* [Installation / インストール](Installation)
-* [設定方法](設定方法)
+* [[Installation / インストール|Installation]]
+* [[設定方法]]
+* [[カスタムCSS]]
