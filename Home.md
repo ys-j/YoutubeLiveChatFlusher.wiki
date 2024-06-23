@@ -2,4 +2,4 @@
 
 インストール～基本設定の方法、主要な機能の説明、カスタマイズのメモ書きです。
 
-* [Installation / インストール](/Installation)
+* [Installation / インストール](../wiki/Installation)
