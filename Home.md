@@ -2,4 +2,4 @@
 
 インストール～基本設定の方法、主要な機能の説明、カスタマイズのメモ書きです。
 
-* [Installation / インストール](//github.com/ys-j/YoutubeLiveChatFlusher/wiki/Installation)
+* [Installation / インストール](Installation)
