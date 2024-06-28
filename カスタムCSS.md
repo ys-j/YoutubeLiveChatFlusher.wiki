@@ -16,4 +16,4 @@
 * モデレーターのメッセージが流れるスピードを1/2にする\
 モデレーターのカスタムCSS: `animation-duration: calc(var(--yt-lcf-animation-duration) * 2);`
 * チャンネル管理者のメッセージの文字サイズを2倍にする\
-モデレーターのカスタムCSS: `font-size: calc(var(--yt-lcf-font-size) * 2);`
+チャンネル管理者のカスタムCSS: `font-size: calc(var(--yt-lcf-font-size) * 2);`
