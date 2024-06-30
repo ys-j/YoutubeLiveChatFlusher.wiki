@@ -17,3 +17,5 @@
 モデレーターのカスタムCSS: `animation-duration: calc(var(--yt-lcf-animation-duration) * 2);`
 * チャンネル管理者のメッセージの文字サイズを2倍にする\
 チャンネル管理者のカスタムCSS: `font-size: calc(var(--yt-lcf-font-size) * 2);`
+* （強制的に）背景を消す\
+カスタムCSS: `background: none !important;`
