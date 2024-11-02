@@ -5,3 +5,4 @@
 * [[Installation / インストール|Installation]]
 * [[設定方法]]
 * [[カスタムCSS]]
+* [[フォント権限]] ※Chrome版のみ
