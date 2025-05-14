@@ -15,9 +15,9 @@
 
 1. Download XPI file from [here (direct link of version 0.7.6)](https://addons.mozilla.org/firefox/downloads/file/4426088/youtube_livechat_flusher-0.7.6.xpi).\
 [このリンク (バージョン0.7.6)](https://addons.mozilla.org/firefox/downloads/file/4426088/youtube_livechat_flusher-0.7.6.xpi) からXPIファイルをダウンロードする。
-2. Press "Add" button.\
-「インストールを続行」ボタンを押す。\
-![image](https://github.com/user-attachments/assets/cc638a4a-52a0-4d73-9663-e483dfa34cc8)
+2. Press "<u>C</u>ontinue to Installation" button.\
+「インストールを続行(C)」ボタンを押す。\
+![image](https://github.com/user-attachments/assets/cd886f71-bd0f-4d78-8c81-dd99c3dc8c0c)
 
 ## Chrome
 
