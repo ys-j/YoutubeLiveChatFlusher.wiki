@@ -13,9 +13,13 @@
 
 ### Old Version / 旧バージョン
 
-1. Download XPI file from [here (direct link of version 0.7.6)](https://addons.mozilla.org/firefox/downloads/file/4426088/youtube_livechat_flusher-0.7.6.xpi).\
+1. Open "about:config".\
+"about:config"を開く。
+2. Switch `xpinstall.signatures.required` to `false`.\
+`xpinstall.signatures.required`を`false`にする。
+3. Download XPI file from [here (direct link of version 0.7.6)](https://addons.mozilla.org/firefox/downloads/file/4426088/youtube_livechat_flusher-0.7.6.xpi).\
 [このリンク (バージョン0.7.6)](https://addons.mozilla.org/firefox/downloads/file/4426088/youtube_livechat_flusher-0.7.6.xpi) からXPIファイルをダウンロードする。
-2. Press "<u>C</u>ontinue to Installation" button.\
+4. Press "<u>C</u>ontinue to Installation" button.\
 「インストールを続行(C)」ボタンを押す。\
 ![image](https://github.com/user-attachments/assets/cd886f71-bd0f-4d78-8c81-dd99c3dc8c0c)
 
